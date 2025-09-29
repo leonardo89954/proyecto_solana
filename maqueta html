@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Solana - Home</title>
+    <style >
+        
+        *, *:after, *:before{
+            padding:0;
+            margin:0;
+        }
+        html{
+            overflow-x: hidden;
+            width:100vw;
+            min-height:100vh;
+            box-sizing: border-box;
+        }
+        h1 {
+            color: white;
+            border-width: 3px;
+            text-align: center;
+            border-color: currentColor;
+
+        }
+
+        .n {
+            text-align: center;
+        }
+
+        body {
+            background-color: #000000;
+            margin: 0%;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            
+        }
+
+        #show {
+            color: white;
+            background: linear-gradient(90deg, purple, black);
+            border-radius: 25px;
+
+        }
+
+        #otro {
+            background: transparent;
+            color: white;
+            border-radius: 25px;
+
+        }
+
+        .descripcion {
+            color: black;
+        }
+
+        .n {
+            color: black;
+        }
+
+        a {
+            color: black;
+        }
+
+        a:hover {
+            color: black;
+        }
+
+        .descripcion {
+            color: black;
+            background-color: rgb(14, 142, 216);
+            text-align: center;
+            font-weight: 400;
+            padding: 8px;
+            margin: 0;
+
+        }
+        .descripcion:hover{
+           color: white;
+        }
+
+        .ñ {
+            color: blue;
+            text-align: center;
+        }
+
+        .contenedor-botones {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        @media (min-width:1024px) {
+            .container-right {
+                width: 1600px;
+                height: 1600px;
+                margin-left: -840px;
+            }
+
+            .container-left {
+                width: 1200px;
+                height: 1200px;
+                margin-left: -490px;
+            }
+        }
+
+        .ring-left {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: right top;
+        }
+
+        .ring-right {
+
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: left top ;
+        }
+        .hero-content{
+             display: flex;
+             justify-content: space-between;
+             max-height: 720px;
+             overflow: hidden;
+             position: relative;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="banner">
+        <p class="descripcion">BREAKPOINT 2025- nueva ciudad, nuevas sensaciones. ¡Acceso anticipado! → </p>
+    </div>
+    <nav>
+       
+    </nav>
+    <section class="hero-content">
+        <div class="container-left">
+            <img class="ring-left" src="imagenes/ring original.png">
+        </div>
+        <div class="container-right">
+            <img class="ring-right" src="imagenes/ring-left.png">
+        </div>
+       
+    </section>
+    <section>
+        <p class="ñ">Herramientas e integraciones de potenciación de empresas de todo el mundo</p>
+    </section>
+</body>
+
+</html>
